@@ -1,0 +1,35 @@
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1440px;
+    height: 81px;
+    background: #ffffff; /* белый фон */
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+  
+  .header-logo {
+    width: 105px;
+    height: 66px;
+    object-fit: contain;
+    margin-right: 50px;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 40px;
+  }
+  
+  .nav-links a {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 23px;
+    color: #000000;
+    position: relative;
+    top: 5px;
+    text-decoration: none;
+  }

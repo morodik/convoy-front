@@ -1,0 +1,163 @@
+/* Фон страницы */
+.login-page {
+    position: relative;
+    width: 1440px;
+    height: 1024px;
+    background: #f5f5f5; /* Можно поменять на белый */
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Логотип */
+.logo {
+    position: absolute;
+    width: 140px;
+    height: 58px;
+    left: 650px;
+    top: 80px;
+
+    font-family: 'Keania One', sans-serif;
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 78px;
+    color: #000000;
+}
+
+/* Блок формы */
+.login-form {
+    position: absolute;
+    width: 430px;
+    height: 387px;
+    left: 485px;
+    top: 181px;
+
+    background: #ffffff;
+    border-radius: 15px 15px 15px 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Заголовок */
+.login-form h2 {
+    top: -40px;
+    position: relative;
+    margin-bottom: 30px;
+    font-size: 32px;
+    font-weight: 500;
+    color: #222223;
+}
+
+/* Поля ввода */
+.input-field {
+    width: 390px;
+    height: 44px;
+    background: #D9D9D9;
+    border-radius: 13px;
+    border: none;
+    position: relative;
+    top: -40px;
+  
+    padding-left: 16px; /* чтобы текст был с отступом */
+    font-family: 'Abel', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+    color: #878787;
+    outline: none; /* убираем подсветку синюю */
+    margin-bottom: 20px;
+  }
+
+/* Кнопка Войти */
+.login-button {
+    width: 400px;
+    height: 44px;
+    position: relative;
+    top: -40px;
+    padding: 15px;
+    background: #222223;
+    color: #D9D9D9;
+    font-size: 14px;
+    font-weight: 400;
+    border: none;
+    border-radius: 13px;
+    cursor: pointer;
+    
+    line-height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Ссылка "Забыли пароль?" */
+.forgot-password {
+    position: relative;
+    width: 235px;
+    height: 20px;
+    margin-top: -10px; /* чтобы приблизить к полю */
+    margin-bottom: 20px;
+    left: -75px;
+    top: -40px;
+  
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+  
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  
+    color: #878787;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  .forgot-password:hover {
+    text-decoration: underline;
+  }
+
+  /* Текст "или" */
+.or-text {
+    position: relative;
+    margin: 15px 0;
+    top: -40px;
+  
+    font-family: 'Abel', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+    text-align: center;
+  
+    color: #878787;
+  }
+  
+  /* Кнопка Зарегистрироваться */
+  .register-button {
+    width: 390px;
+    height: 44px;
+    position: relative;
+    top: -40px;
+  
+    background: #D9D9D9;
+    border-radius: 13px;
+    border: none;
+  
+    font-family: 'Abel', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+    color: #878787;
+  
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .register-button:hover {
+    background: #cfcfcf;
+  }
