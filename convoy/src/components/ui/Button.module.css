@@ -1,0 +1,37 @@
+.btn {
+  width: 100%;
+  padding: 0.75rem;
+  background: var(--amber-dim);
+  border: 1px solid rgba(232, 184, 75, 0.25);
+  border-radius: 6px;
+  color: var(--amber);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, transform 0.15s;
+}
+.btn:hover:not(:disabled) {
+  background: rgba(232, 184, 75, 0.18);
+  border-color: rgba(232, 184, 75, 0.4);
+}
+.btn:active:not(:disabled) {
+  transform: scale(0.99);
+}
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* secondary variant */
+.btnSecondary {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+.btnSecondary:hover:not(:disabled) {
+  border-color: var(--border-hi);
+  color: var(--text);
+  background: none;
+}

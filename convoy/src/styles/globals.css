@@ -1,0 +1,89 @@
+/* ─────────────────────────────────────
+   TOKENS
+───────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg:          #0c0e0d;
+  --surface:     #131614;
+  --surface2:    #161a18;
+  --border:      #1f2421;
+  --border-hi:   #2e3530;
+  --faint:       #1a1e1c;
+  --text:        #d4dbd5;
+  --muted:       #4a5549;
+  --muted-hi:    #6a7a69;
+  --amber:       #e8b84b;
+  --amber-dim:   rgba(232, 184, 75, 0.10);
+  --amber-glow:  rgba(232, 184, 75, 0.06);
+  --green:       #5dcea0;
+  --green-dim:   rgba(93, 206, 160, 0.08);
+  --red:         #d96060;
+  --red-dim:     rgba(217, 96, 96, 0.10);
+  --mono:        'IBM Plex Mono', monospace;
+  --sans:        'IBM Plex Sans', sans-serif;
+  --radius-sm:   4px;
+  --radius-md:   6px;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+#root {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* CRT scanline overlay */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.022) 2px,
+    rgba(0, 0, 0, 0.022) 4px
+  );
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* ─────────────────────────────────────
+   SCROLLBAR
+───────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+/* ─────────────────────────────────────
+   ANIMATIONS (global – shared via var names)
+───────────────────────────────────── */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes fadein {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.2; }
+}

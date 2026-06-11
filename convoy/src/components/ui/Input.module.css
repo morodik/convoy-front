@@ -1,0 +1,54 @@
+/* plain input */
+.inp {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+}
+.inp::placeholder { color: var(--muted); }
+.inp:focus {
+  border-color: var(--border-hi);
+  box-shadow: 0 0 0 3px var(--amber-glow);
+}
+
+/* prefixed input row */
+.inputRow {
+  display: flex;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  overflow: hidden;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.inputRow:focus-within {
+  border-color: var(--border-hi);
+  box-shadow: 0 0 0 3px var(--amber-glow);
+}
+.prefix {
+  padding: 0 0 0 1rem;
+  display: flex;
+  align-items: center;
+  color: var(--muted);
+  font-size: 12px;
+  user-select: none;
+}
+.prefixedInp {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 0.75rem 1rem;
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--text);
+  outline: none;
+  min-width: 0;
+}
+.prefixedInp::placeholder { color: var(--muted); }
+.prefixedInp:disabled     { opacity: 0.5; }
